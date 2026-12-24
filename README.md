@@ -2,7 +2,7 @@
 
 ![Embroidery Samurai Meets Crochet Fox Wizard](assets/cover_thumbnail_hd.png)
 
-A 4-step, reproducible Python pipeline using Google's **Nano Banana 3** (`gemini-nano-banana-3`) and **Veo 3.1 Fast** (`veo-3.1-fast-generate-001`) to generate two character-locked handmade craft worlds (**Embroidery Samurai** + **Crochet Fox Wizard**) and merge them with an 8-second crossover bridge into one continuous **98-second mixed-media AI stop-motion film**.
+A 4-step, reproducible Python pipeline using Google's **Nano Banana 3** (`gemini-nano-banana-3`) and **Veo 3.1 Fast** (`veo-3.1-fast-generate-001`) to generate two character-locked handmade craft worlds (**Embroidery Samurai** + **Crochet Fox Wizard & his Crocheted Owl companion**) and merge them with an 8-second crossover bridge into one continuous **98-second mixed-media AI stop-motion film**.
 
 - **Watch the 98s Film on YouTube:** https://youtu.be/a90T_H6QGUQ
 - **Read the Full Tutorial on DEV.to (GDE):** https://dev.to/gde/embroidery-samurai-meets-crochet-fox-wizard-building-a-98-second-mixed-media-ai-animation-with-35n0
