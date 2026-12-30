@@ -74,3 +74,7 @@ pip install google-genai python-dotenv imageio-ffmpeg
 
 *Created by **Robina Mirbahar** (Google Developer Expert in AI & Cloud).*  
 *Disclosure: Google Cloud credits were provided for this project through the Google Developer Experts (GDE) program.*
+
+---
+
+⭐ Star this repo if you found it useful! 🐛 Found a bug? [Report it here](https://github.com/RobinaMirbahar/embroidery-samurai-nano-banana-veo/issues)
